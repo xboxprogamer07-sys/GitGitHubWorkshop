@@ -1,7 +1,7 @@
-# Title
+# Favorite Cartoon Characters
 
-Author: Victor E Bull
+Author: Winnie the Pooh
 
 Date: 2/4/2026
 
-![Picture of UB Mascot Victor E Bull](images/Cover.jpg)
+![Picture of Winnie the Pooh](images/Winniethepooh.png)
